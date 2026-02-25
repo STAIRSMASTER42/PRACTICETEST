@@ -1,11 +1,29 @@
-# Sample practice questions
-# Format: one question per line (customize as needed)
+ID: q1
+TYPE: MC
+PROMPT: What is the capital of France?
+CHOICES:
+A) London
+B) Paris
+C) Berlin
+D) Madrid
+ANSWER: B
+EXPLANATION: Paris is the capital and largest city of France.
+TAGS: geography, europe
 
-What is the capital of France?
-Paris
+ID: q2
+TYPE: TF
+PROMPT: The keyword used to define a class in Java is "class".
+ANSWER: TRUE
+EXPLANATION: In Java, the 'class' keyword is used to declare a class.
 
-What is 2 + 2?
-4
-
-Which keyword is used to define a class in Java?
-class
+ID: q3
+TYPE: SALL
+PROMPT: Which of the following are primitive types in Java? (Select all that apply.)
+CHOICES:
+A) int
+B) String
+C) boolean
+D) Integer
+E) double
+ANSWER: A,C,E
+EXPLANATION: int, boolean, and double are primitives. String and Integer are reference types.

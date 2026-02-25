@@ -4,8 +4,8 @@ A JavaFX application for creating and taking practice tests.
 
 ## Requirements
 
-- **Java 21**
-- **Gradle** (or use the included wrapper)
+- **Java 17+** (project targets Java 21; runs on JDK 17–25)
+- **Gradle** – use the included wrapper (`./gradlew`), no install needed
 
 ## Project structure
 
@@ -20,13 +20,7 @@ A JavaFX application for creating and taking practice tests.
 ./gradlew run
 ```
 
-If you don’t have the Gradle wrapper yet, generate it with:
-
-```bash
-gradle wrapper
-```
-
-Then run the app with `./gradlew run`.
+Opens the **Practice Tester** window. Close the window to exit.
 
 ## Build
 
@@ -36,6 +30,7 @@ Then run the app with `./gradlew run`.
 
 ## Tech
 
-- Java 21
-- Gradle (application plugin)
-- JavaFX (OpenJFX) via `org.openjfx.javafxplugin`
+- Java 21 (source/target)
+- Gradle 9.1.0 (application plugin)
+- JavaFX 21 (OpenJFX) via `org.openjfx.javafxplugin`
+- Foojay toolchain resolver (optional JDK 21 auto-provisioning)
