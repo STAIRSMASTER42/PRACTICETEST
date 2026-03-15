@@ -34,6 +34,14 @@ public class QuestionParser {
     }
 
     /**
+     * Parse questions from a classpath resource path (e.g. "data/econ-module-9.txt").
+     */
+    public List<Question> parseQuestionsFromResource(String resourcePath) throws IOException {
+        String content = loadResource(resourcePath);
+        return parseFromContent(content);
+    }
+
+    /**
      * Parse questions from a file path (e.g. review file).
      */
     public List<Question> parseQuestions(Path path) throws IOException {

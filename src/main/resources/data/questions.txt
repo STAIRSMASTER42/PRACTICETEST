@@ -27,3 +27,23 @@ D) Integer
 E) double
 ANSWER: A,C,E
 EXPLANATION: int, boolean, and double are primitives. String and Integer are reference types.
+TAGS: java, types
+
+ID: q4
+TYPE: MC
+PROMPT: What is 2 + 2?
+CHOICES:
+A) 3
+B) 4
+C) 5
+D) 22
+ANSWER: B
+EXPLANATION: Basic arithmetic: 2 + 2 = 4.
+TAGS: math
+
+ID: q5
+TYPE: TF
+PROMPT: In Java, the main method must be declared as public static void main(String[] args).
+ANSWER: TRUE
+EXPLANATION: The JVM looks for this exact signature to start the application.
+TAGS: java

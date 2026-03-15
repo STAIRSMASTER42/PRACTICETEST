@@ -1,0 +1,316 @@
+ID: econ-open-1
+TYPE: MC
+PROMPT: GNP (Gross National Product) equals GDP plus
+CHOICES:
+A) a statistical discrepancy
+B) the capital consumption allowance
+C) net receipts of factor income from the rest of the world
+D) indirect business taxes
+ANSWER: C
+EXPLANATION: GNP equals GDP plus net factor income from abroad, also called net receipts of factor income from the rest of the world.
+TAGS: economics, gnp, gdp, national-income
+
+ID: econ-open-2
+TYPE: MC
+PROMPT: Gross National Product represents the sum of which expenditure categories?
+CHOICES:
+A) consumption, investment, government purchases, and the current account balance
+B) consumption, investment, tax collections, and the current account balance
+C) consumption, investment, government purchases, and the capital account balance
+D) savings, investment, tax collections, and government purchases
+ANSWER: A
+EXPLANATION: In an open economy, output is measured as consumption plus investment plus government purchases plus the current account balance.
+TAGS: economics, gnp, expenditure-approach, current-account
+
+ID: econ-open-3
+TYPE: MC
+PROMPT: The difference between Gross National Product (GNP) and National Income is a trivial amount.
+CHOICES:
+A) True
+B) False. National income equals GNP plus depreciation less net unilateral transfers.
+C) False. National income equals GNP less depreciation less net unilateral transfers.
+D) False. National income equals GNP less depreciation plus net unilateral transfers.
+ANSWER: C
+EXPLANATION: National income equals GNP minus depreciation and minus net unilateral transfers.
+TAGS: economics, gnp, national-income
+
+ID: econ-open-4
+TYPE: MC
+PROMPT: In an open economy holding GNP and consumption spending constant and where private saving equals domestic investment, a government budget deficit must be matched by
+CHOICES:
+A) a positive difference between domestic exports and imports
+B) a current account balance
+C) a current account deficit
+D) a current account surplus
+ANSWER: C
+EXPLANATION: If private saving equals investment, then a government budget deficit reduces national saving and must be offset by a current account deficit.
+TAGS: economics, current-account, saving, budget-deficit
+
+ID: econ-open-5
+TYPE: MC
+PROMPT: Which of the following is NOT an account in the balance of payments?
+CHOICES:
+A) Current account
+B) Financial account
+C) Capital account
+D) Future account
+ANSWER: D
+EXPLANATION: The balance of payments includes the current account, capital account, and financial account. There is no future account.
+TAGS: economics, balance-of-payments
+
+ID: econ-open-6
+TYPE: MC
+PROMPT: Which of the following is not part of the definition for Gross National Product?
+CHOICES:
+A) The market value
+B) of all final goods and services
+C) produced within a country's borders
+D) within a given period of time
+ANSWER: C
+EXPLANATION: Produced within a country's borders describes GDP, not GNP. GNP is based on production by a country's factors of production.
+TAGS: economics, gnp, gdp, definitions
+
+ID: econ-open-7
+TYPE: MC
+PROMPT: In theory, current account + capital account + financial account = 0. In reality, a statistical discrepancy is often included to achieve this balance. Which account is the most likely source of the discrepancy?
+CHOICES:
+A) Current account
+B) Financial account
+C) Capital account
+D) Government budget account
+ANSWER: B
+EXPLANATION: Financial account transactions are large, complex, and harder to measure accurately, so they are the most common source of statistical discrepancies.
+TAGS: economics, balance-of-payments, financial-account
+
+ID: econ-open-8
+TYPE: MC
+PROMPT: We have the following data for a hypothetical open economy:
+GNP = 14,000
+Consumption = 8,000
+Investment = 1,000
+Government Purchases = 1,200
+What is the current account balance?
+CHOICES:
+A) 3,800
+B) 2,800
+C) -3,800
+D) 4,200
+ANSWER: A
+EXPLANATION: Use Y = C + I + G + CA. So CA = 14,000 - 8,000 - 1,000 - 1,200 = 3,800.
+TAGS: economics, current-account, calculation
+
+ID: econ-open-9
+TYPE: MC
+PROMPT: We have the following data for a hypothetical closed economy:
+GNP = 12,000
+Consumption = 8,200
+Government Purchases = 1,200
+Tax Collections = 1,200
+What is private saving?
+CHOICES:
+A) 2,600
+B) 1,400
+C) 3,800
+D) 0
+ANSWER: A
+EXPLANATION: Private saving equals Y - T - C = 12,000 - 1,200 - 8,200 = 2,600.
+TAGS: economics, private-saving, calculation
+
+ID: econ-open-10
+TYPE: MC
+PROMPT: Using the same closed economy data:
+GNP = 12,000
+Consumption = 8,200
+Government Purchases = 1,200
+Tax Collections = 1,200
+What is government saving?
+CHOICES:
+A) -1,200
+B) 0
+C) 1,200
+D) 2,600
+ANSWER: B
+EXPLANATION: Government saving equals T - G = 1,200 - 1,200 = 0.
+TAGS: economics, government-saving, calculation
+
+ID: econ-open-11
+TYPE: MC
+PROMPT: Using the same closed economy data:
+GNP = 12,000
+Consumption = 8,200
+Government Purchases = 1,200
+Tax Collections = 1,200
+What must investment expenditure equal?
+CHOICES:
+A) 1,200
+B) 0
+C) 2,600
+D) 3,800
+ANSWER: C
+EXPLANATION: In a closed economy, total saving equals investment. Total saving is 2,600 + 0 = 2,600, so investment is 2,600.
+TAGS: economics, investment, closed-economy, calculation
+
+ID: econ-open-12
+TYPE: MC
+PROMPT: We have the following data for a hypothetical open economy:
+GNP = 10,000
+Consumption = 8,000
+Investment = 1,200
+Government Purchases = 1,400
+Tax Collections = 1,200
+What is total national saving?
+CHOICES:
+A) 600
+B) -600
+C) 1,200
+D) 2,000
+ANSWER: A
+EXPLANATION: National saving equals Y - C - G = 10,000 - 8,000 - 1,400 = 600.
+TAGS: economics, national-saving, calculation
+
+ID: econ-open-13
+TYPE: MC
+PROMPT: Using the same open economy data:
+GNP = 10,000
+Consumption = 8,000
+Investment = 1,200
+Government Purchases = 1,400
+Tax Collections = 1,200
+What is the current account balance?
+CHOICES:
+A) 600
+B) -600
+C) 1,200
+D) -1,200
+ANSWER: B
+EXPLANATION: CA = S - I = 600 - 1,200 = -600.
+TAGS: economics, current-account, calculation
+
+ID: econ-open-14
+TYPE: MC
+PROMPT: A California fishery donated a box of shrimp for a Paris seafood show. The main transaction in the U.S. balance of payments is recorded as
+CHOICES:
+A) no change
+B) a debit
+C) a credit
+D) a statistical discrepancy
+ANSWER: C
+EXPLANATION: The shipment of shrimp abroad is an export of goods, which is recorded as a credit in the current account. The offsetting entry is a debit for a unilateral transfer.
+TAGS: economics, balance-of-payments, current-account, transfers
+
+ID: econ-open-15
+TYPE: MC
+PROMPT: Given the following balance of payments data:
+Current Account Balance = 1,250
+Capital Account Balance = -50
+What must the Financial Account Balance be?
+CHOICES:
+A) 1,200
+B) -1,200
+C) -1,300
+D) 1,300
+ANSWER: B
+EXPLANATION: CA + KA + FA = 0, so 1,250 + (-50) + FA = 0. Therefore FA = -1,200.
+TAGS: economics, financial-account, balance-of-payments, calculation
+
+ID: econ-open-16
+TYPE: MC
+PROMPT: The United States has run current account deficits in almost every year since the mid-1980s. Does a steadily more negative international investment position as a share of GDP therefore make sense?
+CHOICES:
+A) Yes, because current account deficits imply the U.S. imports more than exports, including assets, so IIP must be negative for unrelated reasons.
+B) Yes, the data are contradictory because nominal GDP growth should keep the ratio flat.
+C) No, increasingly large current account deficits coupled with slower nominal GDP growth imply a more negative IIP/GDP ratio over time.
+D) None of the above.
+ANSWER: C
+EXPLANATION: Repeated current account deficits accumulate into a more negative net foreign asset position, especially when nominal GDP growth is not fast enough to offset the deterioration.
+TAGS: economics, iip, current-account, macro
+
+ID: econ-open-17
+TYPE: MC
+PROMPT: Suppose U.S. foreign assets are 66 percent of GDP and U.S. foreign liabilities are 96 percent of GDP. Suppose 68 percent of U.S. foreign assets are denominated in foreign currencies, while all liabilities are denominated in U.S. dollars. A 15 percent depreciation of the dollar causes foreigners to experience a net capital
+CHOICES:
+A) gain
+B) loss
+C) inflow
+D) transfer
+ANSWER: B
+EXPLANATION: A dollar depreciation raises the dollar value of U.S. foreign-currency assets while liabilities stay unchanged. That improves the U.S. net foreign asset position and reduces foreigners' net claims, which is a capital loss for foreigners.
+TAGS: economics, exchange-rates, iip, valuation-effects
+
+ID: econ-open-18
+TYPE: MC
+PROMPT: In the previous question, what is the approximate size of the foreigners' net capital loss as a percent of U.S. GDP?
+CHOICES:
+A) 4%
+B) 5%
+C) 7%
+D) 10%
+ANSWER: C
+EXPLANATION: 68 percent of 66 percent of GDP equals 44.88 percent of GDP. A 15 percent depreciation raises the value of those assets by 6.732 percent of GDP, which rounds to 7 percent.
+TAGS: economics, exchange-rates, calculation, valuation-effects
+
+ID: econ-open-19
+TYPE: TF
+PROMPT: If a country has a current account surplus, then it must be lending to the rest of the world on net.
+ANSWER: TRUE
+EXPLANATION: A current account surplus means national saving exceeds domestic investment, so the country is acquiring net claims on foreigners.
+TAGS: economics, current-account, saving
+
+ID: econ-open-20
+TYPE: TF
+PROMPT: In a closed economy, the current account balance can be negative.
+ANSWER: FALSE
+EXPLANATION: In a closed economy there is no foreign sector, so the current account balance is zero.
+TAGS: economics, closed-economy, current-account
+
+ID: econ-open-21
+TYPE: TF
+PROMPT: Government saving is calculated as tax collections minus government purchases.
+ANSWER: TRUE
+EXPLANATION: Government saving is Sg = T - G.
+TAGS: economics, government-saving
+
+ID: econ-open-22
+TYPE: TF
+PROMPT: Gross Domestic Product and Gross National Product always have the same value.
+ANSWER: FALSE
+EXPLANATION: GDP measures production within borders, while GNP adjusts for net factor income from abroad.
+TAGS: economics, gdp, gnp
+
+ID: econ-open-23
+TYPE: SALL
+PROMPT: Which of the following are official components of the balance of payments? (Select all that apply.)
+CHOICES:
+A) Current account
+B) Financial account
+C) Capital account
+D) Future account
+E) Statistical discrepancy
+ANSWER: A,B,C
+EXPLANATION: The official accounts are the current account, capital account, and financial account. The statistical discrepancy is an adjustment item, not one of the main accounts.
+TAGS: economics, balance-of-payments
+
+ID: econ-open-24
+TYPE: SALL
+PROMPT: Which statements about current account deficits are correct? (Select all that apply.)
+CHOICES:
+A) They imply domestic saving is less than domestic investment.
+B) They imply a country is borrowing from abroad on net.
+C) They always mean the economy is in recession.
+D) They tend to worsen a country's net foreign asset position over time if they persist.
+ANSWER: A,B,D
+EXPLANATION: A current account deficit means investment exceeds saving and the country is borrowing from the rest of the world. Persistent deficits tend to make the international investment position more negative over time.
+TAGS: economics, current-account, net-foreign-assets
+
+ID: econ-open-25
+TYPE: SALL
+PROMPT: Which of the following are needed to compute private saving? (Select all that apply.)
+CHOICES:
+A) National income or output
+B) Consumption
+C) Tax collections
+D) Exports
+E) Government purchases
+ANSWER: A,B,C
+EXPLANATION: Private saving is Sp = Y - T - C. Government purchases are not directly part of the formula for private saving.
+TAGS: economics, private-saving, formulas

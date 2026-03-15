@@ -11,15 +11,22 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 public class PracticeTesterApp extends Application {
 
     @Override
     public void start(Stage stage) {
-        List<Question> questions;
+        QuestionParser parser = new QuestionParser();
+        Map<String, List<Question>> questionBanks = new LinkedHashMap<>();
+
         try {
-            questions = new QuestionParser().parseQuestions();
+            List<Question> main = parser.parseQuestions();
+            if (main != null && !main.isEmpty()) {
+                questionBanks.put("Main", main);
+            }
         } catch (IOException e) {
             showAlert(stage, "Could not load questions file: " + e.getMessage());
             return;
@@ -28,7 +35,16 @@ public class PracticeTesterApp extends Application {
             return;
         }
 
-        if (questions == null || questions.isEmpty()) {
+        try {
+            List<Question> econ = parser.parseQuestionsFromResource("data/econ-module-9.txt");
+            if (econ != null && !econ.isEmpty()) {
+                questionBanks.put("Econ Module 9", econ);
+            }
+        } catch (Exception ignored) {
+            // Optional bank; continue with Main only
+        }
+
+        if (questionBanks.isEmpty()) {
             showAlert(stage, "No questions found");
             return;
         }
@@ -41,7 +57,7 @@ public class PracticeTesterApp extends Application {
             return;
         }
 
-        StartView startView = new StartView(stage, questions, reviewFile);
+        StartView startView = new StartView(stage, questionBanks, reviewFile);
         Scene startScene = new Scene(startView.buildRoot(), 500, 400);
         startView.setStartScene(startScene);
 

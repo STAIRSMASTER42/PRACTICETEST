@@ -17,23 +17,26 @@ import java.io.IOException;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.stream.Collectors;
 
 public class StartView {
 
     private final Stage stage;
-    private final List<Question> mainBank;
+    private final Map<String, List<Question>> questionBanks;
     private final Path reviewFile;
 
     private Scene startScene;
+    private ComboBox<String> bankCombo;
     private ComboBox<String> tagCombo;
     private CheckBox shuffleCheckBox;
     private Label statusLabel;
 
-    public StartView(Stage stage, List<Question> mainBank, Path reviewFile) {
+    public StartView(Stage stage, Map<String, List<Question>> questionBanks, Path reviewFile) {
         this.stage = stage;
-        this.mainBank = mainBank != null ? new ArrayList<>(mainBank) : new ArrayList<>();
+        this.questionBanks = questionBanks != null ? new LinkedHashMap<>(questionBanks) : new LinkedHashMap<>();
         this.reviewFile = reviewFile;
     }
 
@@ -49,17 +52,17 @@ public class StartView {
         Label titleLabel = new Label("Practice Tester");
         titleLabel.setStyle("-fx-font-size: 24px; -fx-font-weight: bold;");
 
+        bankCombo = new ComboBox<>(FXCollections.observableArrayList(questionBanks.keySet()));
+        if (!questionBanks.isEmpty()) {
+            bankCombo.getSelectionModel().select(0);
+        }
+        bankCombo.setOnAction(e -> updateTagsAndStatus());
+
         shuffleCheckBox = new CheckBox("Shuffle questions");
         tagCombo = new ComboBox<>();
-        List<String> tagOptions = new ArrayList<>();
-        tagOptions.add("All");
-        mainBank.stream()
-                .flatMap(q -> q.tags().stream())
-                .distinct()
-                .sorted()
-                .forEach(tagOptions::add);
-        tagCombo.setItems(FXCollections.observableList(tagOptions));
-        tagCombo.getSelectionModel().select(0);
+        tagCombo.setOnAction(e -> updateStatus());
+
+        updateTagsAndStatus();
 
         Button startQuizButton = new Button("Start Quiz");
         startQuizButton.setOnAction(e -> startQuiz(false));
@@ -68,10 +71,11 @@ public class StartView {
 
         statusLabel = new Label();
         statusLabel.setStyle("-fx-font-size: 12px;");
-        updateStatus();
 
         root.getChildren().addAll(
                 titleLabel,
+                new Label("Question bank:"),
+                bankCombo,
                 shuffleCheckBox,
                 new Label("Tag filter:"),
                 tagCombo,
@@ -83,8 +87,29 @@ public class StartView {
         return root;
     }
 
+    private List<Question> getCurrentBankQuestions() {
+        String key = bankCombo.getSelectionModel().getSelectedItem();
+        if (key == null) return new ArrayList<>();
+        return questionBanks.getOrDefault(key, new ArrayList<>());
+    }
+
+    private void updateTagsAndStatus() {
+        List<Question> bank = getCurrentBankQuestions();
+        List<String> tagOptions = new ArrayList<>();
+        tagOptions.add("All");
+        bank.stream()
+                .flatMap(q -> q.tags().stream())
+                .distinct()
+                .sorted()
+                .forEach(tagOptions::add);
+        tagCombo.setItems(FXCollections.observableList(tagOptions));
+        tagCombo.getSelectionModel().select(0);
+        updateStatus();
+    }
+
     private void updateStatus() {
-        int n = mainBank.size();
+        List<Question> bank = getCurrentBankQuestions();
+        int n = bank.size();
         String pathStr = reviewFile != null ? reviewFile.toString() : "(none)";
         statusLabel.setText("Loaded " + n + " question(s).\nReview file: " + pathStr);
     }
@@ -128,7 +153,7 @@ public class StartView {
                 return;
             }
         } else {
-            questions = filterByTag(mainBank);
+            questions = filterByTag(getCurrentBankQuestions());
             if (questions.isEmpty()) {
                 showAlert("No questions match the selected tag.");
                 return;
